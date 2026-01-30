@@ -1,7 +1,7 @@
 Welcome to the CS690-BusShuttleProject wiki!
 
 ### Business Requirement
-We create software that helps with increasing and decreasing bus shuttle frequency based on real passenger data. 
+Create software that helps with increasing and decreasing bus shuttle frequency based on real passenger data. 
 
 
 ### Use Cases
